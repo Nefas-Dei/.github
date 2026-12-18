@@ -105,7 +105,7 @@ Ideas take time to explore, and projects take resources to maintain.
 
 If you appreciate what we're creating, voluntary support helps keep the work going.
 
-**[Buy me a cookie — one-time support](ttps://www.patreon.com/NefasDei/posts/buy-me-cookie-178615253)**
+**[Buy me a cookie — one-time support](https://www.patreon.com/NefasDei/posts/buy-me-cookie-178615253)**
 
 **[Become a member — recurring support](https://patreon.com/NefasDei)**
 
